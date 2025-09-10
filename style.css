@@ -1,0 +1,18 @@
+    * {
+      padding: 0;
+      margin: 0;
+      box-sizing: border-box;
+    }
+    body {
+      background-color: black;
+      color: aqua;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .digitalClock {
+      font-size: 60px;
+      text-shadow: 10px 10px 20px aqua;
+      font-family: "Orbitron", sans-serif;
+    }
